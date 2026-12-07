@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:22:17.583Z",
+  "generated_at": "2026-12-07T23:31:03.482Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -923,6 +923,19 @@
       "last_pushed_at": "2026-12-07T00:22:16.694Z",
       "language": "python",
       "lines": 17
+    },
+    "problem:72": {
+      "kind": "problem",
+      "id": "72",
+      "title": "Calculate Jaccard Index for Binary Classification",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/72",
+      "path": "problems/0072-calculate-jaccard-index-for-binary-classification",
+      "first_solved_at": "2026-12-07T23:31:02.533Z",
+      "last_pushed_at": "2026-12-07T23:31:02.533Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
