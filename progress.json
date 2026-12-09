@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:01:18.364Z",
+  "generated_at": "2026-12-09T08:18:43.585Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -949,6 +949,19 @@
       "last_pushed_at": "2026-12-08T14:01:17.325Z",
       "language": "python",
       "lines": 16
+    },
+    "problem:74": {
+      "kind": "problem",
+      "id": "74",
+      "title": "Create Composite Hypervector for a Dataset Row",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/74",
+      "path": "problems/0074-create-composite-hypervector-for-a-dataset-row",
+      "first_solved_at": "2026-12-09T08:18:42.496Z",
+      "last_pushed_at": "2026-12-09T08:18:42.496Z",
+      "language": "python",
+      "lines": 30
     }
   }
 }
