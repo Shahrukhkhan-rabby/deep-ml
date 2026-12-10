@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:35:32.803Z",
+  "generated_at": "2026-12-10T00:39:25.612Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -1001,6 +1001,19 @@
       "last_pushed_at": "2026-12-10T00:35:31.928Z",
       "language": "python",
       "lines": 30
+    },
+    "problem:78": {
+      "kind": "problem",
+      "id": "78",
+      "title": "Descriptive Statistics Calculator",
+      "difficulty": "easy",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/78",
+      "path": "problems/0078-descriptive-statistics-calculator",
+      "first_solved_at": "2026-12-10T00:39:24.805Z",
+      "last_pushed_at": "2026-12-10T00:39:24.805Z",
+      "language": "python",
+      "lines": 48
     }
   }
 }
