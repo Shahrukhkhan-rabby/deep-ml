@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T22:45:40.603Z",
+  "generated_at": "2026-12-13T22:46:21.978Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -1118,6 +1118,19 @@
       "last_pushed_at": "2026-12-13T22:45:39.746Z",
       "language": "python",
       "lines": 14
+    },
+    "problem:87": {
+      "kind": "problem",
+      "id": "87",
+      "title": "Adam Optimizer",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/87",
+      "path": "problems/0087-adam-optimizer",
+      "first_solved_at": "2026-12-13T22:46:21.277Z",
+      "last_pushed_at": "2026-12-13T22:46:21.277Z",
+      "language": "python",
+      "lines": 30
     }
   }
 }
